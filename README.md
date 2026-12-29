@@ -1,6 +1,6 @@
 <p align="center">
   <img src="docs/hero.svg" alt="Atelier Engineering Portfolio" width="100%">
-</p>
+</p> 
 
 <p align="center">
   <img src="https://img.shields.io/badge/Next.js-App_Router-0b0b0f?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
