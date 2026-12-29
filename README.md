@@ -20,6 +20,8 @@ A heavyweight, editorial developer portfolio and case study platform. Next.js Ap
 | Cloudflare Pages | `npm run build` | `out` | `STATIC_EXPORT=true`, `NEXT_PUBLIC_SITE_URL`, `NODE_VERSION=22` |
 | Vercel | `npm run build` | framework default | `STATIC_EXPORT=true`, `NEXT_PUBLIC_SITE_URL` |
 
+> **One-time GitHub Pages setup:** in the repository, open **Settings → Pages** and set **Source** to **GitHub Actions** (the workflow token cannot create the Pages site for you). Until then, the `deploy.yml` workflow still builds and uploads the site artifact, but skips the deployment step with a warning. After enabling Pages once, re-run the workflow and every push to `main` deploys automatically.
+
 ## Make it yours
 
 | File | Controls |
