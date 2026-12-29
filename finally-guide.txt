@@ -1,0 +1,37 @@
+FINAL GUIDE
+
+1. Before publishing
+   - Replace all sample data in config/portfolio.config.ts (people, companies, metrics, endorsements).
+   - Set config/seo.config.ts siteUrl and xHandle.
+   - Set your creator details in scripts/encode-attribution.ts and run: npx tsx scripts/encode-attribution.ts
+   - Replace "your-handle" in README.md and the name in LICENSE.
+
+2. Verify the build
+   npm ci
+   npx next typegen
+   npm run typecheck
+   STATIC_EXPORT=true npm run build
+   npx serve out
+
+3. GitHub Pages
+   - Push to the main branch.
+   - Repository Settings, Pages, Source: GitHub Actions.
+   - The workflow sets the base path and site URL automatically.
+
+4. Cloudflare Pages
+   - Build command: npm run build
+   - Output directory: out
+   - Variables: STATIC_EXPORT=true, NEXT_PUBLIC_SITE_URL=https://your.domain, NODE_VERSION=22
+
+5. Vercel
+   - Import the repository.
+   - Variables: STATIC_EXPORT=true, NEXT_PUBLIC_SITE_URL=https://your.domain
+
+6. Custom domain
+   - GitHub Pages: add the domain under Settings, Pages. Create a CNAME record pointing to <user>.github.io, or A records to the GitHub Pages addresses for an apex domain. Re-run the workflow afterwards.
+   - Cloudflare or Vercel: add the domain in the project dashboard and follow the DNS instructions shown.
+
+7. Check after deploy
+   /sitemap.xml  /robots.txt  /rss.xml  /llms.txt
+   Command palette with Ctrl+K or Cmd+K
+   Resume page, Export / Print PDF
