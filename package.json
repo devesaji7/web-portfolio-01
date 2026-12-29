@@ -1,5 +1,5 @@
 {
-  "name": "nextjs-postgresql-template",
+  "name": "atelier-engineering-portfolio",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -12,11 +12,8 @@
     "@fortawesome/free-brands-svg-icons": "^6.7.2",
     "@fortawesome/free-solid-svg-icons": "^6.7.2",
     "@types/three": "^0.188.0",
-    "dotenv": "17.3.1",
-    "drizzle-orm": "0.45.2",
     "gray-matter": "^4.0.3",
     "next": "16.4.6",
-    "pg": "8.20.0",
     "react": "19.2.6",
     "react-dom": "19.2.6",
     "rehype-highlight": "^7.0.2",
@@ -33,10 +30,8 @@
   "devDependencies": {
     "@tailwindcss/postcss": "4.1.17",
     "@types/node": "22.19.15",
-    "@types/pg": "8.18.0",
     "@types/react": "19.2.14",
     "@types/react-dom": "19.2.3",
-    "drizzle-kit": "0.31.10",
     "eslint": "9.39.4",
     "eslint-config-next": "16.4.6",
     "postcss": "8.5.23",
