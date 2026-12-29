@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="Atelier Engineering Portfolio">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#ff7a45"/><stop offset=".5" stop-color="#ffd166"/><stop offset="1" stop-color="#5b8cff"/>
+    </linearGradient>
+    <pattern id="p" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
+    </pattern>
+  </defs>
+  <style>
+    text{font-family:Segoe UI,Helvetica,Arial,sans-serif}
+    .spin{animation:spin 18s linear infinite;transform-origin:970px 210px}
+    .rev{animation:spin 11s linear infinite reverse;transform-origin:970px 210px}
+    .pulse{animation:pulse 3s ease-in-out infinite}
+    .line{stroke-dasharray:160 640;animation:run 4s linear infinite}
+    .up{animation:up 1s ease-out both}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    @keyframes pulse{50%{opacity:.35}}
+    @keyframes run{to{stroke-dashoffset:-800}}
+    @keyframes up{from{opacity:0;transform:translateY(24px)}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect width="1200" height="420" rx="24" fill="#0e0e11"/>
+  <rect width="1200" height="420" rx="24" fill="url(#p)"/>
+  <g class="up">
+    <text x="70" y="105" fill="#ffd166" font-size="18" letter-spacing="6">NEXT.JS · TYPESCRIPT · THREE.JS</text>
+    <text x="70" y="200" fill="#fff" font-size="88" font-weight="800">ATELIER</text>
+    <text x="70" y="265" fill="url(#g)" font-size="46" font-weight="700">Engineering Portfolio</text>
+    <text x="70" y="320" fill="#a7a7b3" font-size="20">Editorial case studies. Static export. Config driven.</text>
+  </g>
+  <path class="line" d="M70 360H730" stroke="url(#g)" stroke-width="4" fill="none"/>
+  <g fill="none" stroke="url(#g)" stroke-width="2">
+    <g class="spin"><ellipse cx="970" cy="210" rx="160" ry="60"/><circle cx="1130" cy="210" r="8" fill="#ffd166"/></g>
+    <g class="rev"><ellipse cx="970" cy="210" rx="60" ry="150"/><circle cx="970" cy="60" r="8" fill="#5b8cff"/></g>
+    <circle class="pulse" cx="970" cy="210" r="105" stroke-dasharray="4 10"/>
+    <path class="pulse" d="M970 165l40 23v45l-40 23-40-23v-45zM930 188l40 23 40-23M970 211v45"/>
+  </g>
+</svg>
