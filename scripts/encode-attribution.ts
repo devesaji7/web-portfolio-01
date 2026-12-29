@@ -1,11 +1,11 @@
 import { readFileSync, writeFileSync } from "node:fs";
 
 const credit = {
-  name: "Template Author",
-  handle: "@your-handle",
+  name: "Sajitha Heshan",
+  handle: "@heshansajitha",
   template: "Atelier Engineering Portfolio",
-  repo: "https://github.com/your-handle/atelier-portfolio",
-  studio: "https://studio.your-handle.example",
+  repo: "https://github.com/heshansajitha/atelier-portfolio",
+  studio: "https://github.com/heshansajitha",
   license: "MIT",
 };
 

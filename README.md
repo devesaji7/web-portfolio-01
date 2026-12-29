@@ -181,7 +181,7 @@ featured: true
 ## ✦ Creator & Attribution
 
 <p align="center">
-  <img src="docs/credit.svg" alt="Designed and Built by YOUR_NAME" width="100%">
+  <img src="docs/credit.svg" alt="Designed and Built by Sajitha Heshan" width="100%">
 </p>
 
 <details open>
@@ -189,7 +189,7 @@ featured: true
 
 | Layer | Implementation | Purpose |
 | :--- | :--- | :--- |
-| **01 · Template Author** | **[YOUR_NAME](https://github.com/YOUR_USERNAME)** | UI/UX Architecture, Design System &amp; Motion SVGs |
+| **01 · Template Author** | **[Sajitha Heshan](https://github.com/heshansajitha)** (@heshansajitha) | UI/UX Architecture, Design System &amp; Motion SVGs |
 | **02 · Runtime Credit** | `components/shell/CreditsModal.tsx` | In-app colophon modal &amp; attribution display |
 | **03 · Integrity Check** | `scripts/encode-attribution.ts` → `lib/core/attribution.ts` | Encoded payload &amp; checksum verification |
 | **04 · Open License** | [`LICENSE`](LICENSE) | Released under the **MIT License** |
@@ -197,5 +197,5 @@ featured: true
 </details>
 
 <p align="center">
-  <sub>Crafted by <a href="https://github.com/YOUR_USERNAME"><b>YOUR_NAME</b></a> · Built with Next.js, TypeScript, Tailwind CSS &amp; Three.js</sub>
+  <sub>Crafted by <a href="https://github.com/heshansajitha"><b>Sajitha Heshan</b></a> (@heshansajitha) · Built with Next.js, TypeScript, Tailwind CSS &amp; Three.js</sub>
 </p>
